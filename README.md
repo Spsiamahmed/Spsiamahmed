@@ -1,3 +1,4 @@
+ My ​main GitHub is now @spiamahmed69 — all my new projects live there.
 
 # 👨💻 SP Siam Ahmed | Full-Stack Web Developer
 
@@ -55,7 +56,7 @@ I architect and develop full-stack web applications that are fast, responsive, a
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| **[Portfolio Website](https://spsiamahmed.github.io)** | Modern responsive portfolio showcasing my work | HTML, CSS, JS, Bootstrap |
+| **[Portfolio Website](https://sp-siam-ahmed.netlify.app)** | Modern responsive portfolio showcasing my work | HTML, CSS, JS, Bootstrap |
 | **[Arctic PDF](https://spsiamahmed.github.io/arctic-pdf/)** | Free browser-based PDF compressor with privacy-first processing | HTML, CSS, JavaScript, PDF.js, pdf-lib |
 | **[Magnific Tool](https://spsiamahmed.github.io/magnific/)** | Modern web utility project for UI/UX experiments and frontend tools | HTML, Tailwind CSS, JavaScript |
 | **E-Commerce Platform** | Full-featured online shopping solution | React, Node.js, MongoDB |
@@ -85,7 +86,8 @@ I architect and develop full-stack web applications that are fast, responsive, a
 
 [NLITH Agency – A Modern Web Development & SaaS Product Studio]
 (https://spsiamahmed.github.io/nlithagency/)
-
+[NLITH AGENCY NEW ]
+(https://nlith-agency.netlify.app/)
 
 ## 🌟 Featured Blog Posts
 
