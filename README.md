@@ -9,7 +9,7 @@
 ![Profile Views](https://img.shields.io/badge/Profile_Views-100k-7c3aed?style=flat-square&logo=github)
 ![Followers](https://img.shields.io/badge/Followers-100k-7c3aed?style=flat-square&logo=github)
 ![Stars](https://img.shields.io/badge/Stars-50k-7c3aed?style=flat-square&logo=github)
-![Repos](https://img.shields.io/badge/Repos-100+-7c3aed?style=flat-square&logo=github)
+![Repos](https://img.shields.io/badge/Repos-10K+-7c3aed?style=flat-square&logo=github)
 ![Commits](https://img.shields.io/badge/Commits-100k-7c3aed?style=flat-square&logo=github)
 
 **Dhaka, Bangladesh** • **HSC Student, Katiadi Government College** • **Building Modern Websites. Creating Digital Experiences.**
